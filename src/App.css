@@ -1,0 +1,31 @@
+.cardContainer{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 2rem;
+}
+
+.card {
+    width: 250px;
+    height: 420px;
+    overflow: hidden;
+    border-radius: 6px;
+    display: grid;
+    grid-template-rows: 400px 20px;
+    grid-template-columns: 230px;
+    background-color: #213547;
+    text-align: center;
+}
+
+.card:hover{
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    cursor: pointer;
+}
+p{
+    margin: 0;
+    padding: 0;
+}
+img{
+    display: block;
+    object-fit: cover;
+}
